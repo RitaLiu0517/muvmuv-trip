@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-muv-bg text-muv-brown font-sans antialiased min-h-screen;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* 簡單的捲軸樣式調整，更符合可愛柔軟感 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-muv-pink/40 rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-muv-pink/60;
+}
